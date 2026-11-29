@@ -31,7 +31,8 @@ const C = {
     { title: "Quince", url: "https://youtu.be/xoHTMm35TH4" },
     { title: "Dieciséis", url: "https://youtu.be/MQEC67wevQE" },
     { title: "Diecisiete", url: "https://youtu.be/wr4b6azC4bU" },
-    { title: "Dieciocho", url: "https://youtube.com/shorts/5lxEertDwtg?feature=share" }
+    { title: "Dieciocho", url: "https://youtube.com/shorts/5lxEertDwtg?feature=share" },
+    { title: "Diecinueve", url: "https://youtu.be/5Mo8turThWs" }
   ],
   credits: "Made with love by {meFull}.",
   // Poems: "music" is the audio file for that poem (put it in the audio folder, or "" for none).
@@ -104,21 +105,90 @@ const C = {
 
 
       ] },
-    { title: "Poem 06 title", music: "audio/poem-06.mp3", lines: [
-      "Replace this with your poem, {first}." ] },
-    { title: "Poem 07 title", music: "audio/poem-07.mp3", lines: [
-      "Replace this with your poem, {first}." ] },
-    { title: "Poem 08 title", music: "audio/poem-08.mp3", lines: [
-      "Replace this with your poem, {first}." ] },
-    { title: "Poem 09 title", music: "audio/poem-09.mp3", lines: [
-      "Replace this with your poem, {first}." ] },
-    { title: "Poem 10 title", music: "audio/poem-10.mp3", lines: [
-      "Replace this with your poem, {first}." ] },
-    { title: "Poem 11 title", music: "audio/poem-11.mp3", lines: [
-      "Replace this with your poem, {first}." ] },
-    { title: "Poem 12 title", music: "audio/poem-12.mp3", lines: [
-      "Replace this with your poem, {first}." ] }
-  ],
+    { title: "Poem 06 title", music: "audio/6.mp3", lines: [
+      "We don't read and write poetry because it's cute. ",
+      "We read and write poetry because we are members of the human race.",
+      "And the human race is filled with passion.",
+      "",
+      "And medicine, law, business, engineering,",
+      " these are noble pursuits and necessary to sustain life.",
+      "But poetry, beauty, romance, love",
+      "these are what we stay alive for.",
+      "",
+      "Oh me, oh life, of the questions of these recurring",
+      "Of the endless trains of the faithless, of cities fill'd with the foolish,",
+      "What good amid these, O me, O life?",
+      "",
+      "Answer. That you are here - that life exists and identity,",
+      "That the powerful play goes on, and you may contribute a verse.",
+      "",
+      "That the powerful play goes on, and you may contribute a verse.",
+      "What will your verse be?",
+        ] },
+    { title: "Relation", music: "audio/7.mp3", lines: [
+      "Ever since we left, {first}.",
+      "not a single gone by since I didn't think of you ",
+      "my life is fucked up but it fucked up in a beautiful way"
+   ] },
+    { title: "Mirror eyes", music: "audio/8.mp3", lines: [
+      "If only you could see yourself through my eyes",
+      "Perhaps you would understand why I marvel at your beauty so quietly",
+      "why your presence steals your my words",
+      "while leaving my hearts full of things it longs to say",
+      " ",
+      "if you could see your self with my eyes",
+      "you would understand why I belive in god",
+      "Because your existence feels delibrate ",
+      "crafted with intention touched with care",
+      "shape by hand which knew excactly what it was doing",
+      "",
+      "You are not an accident",
+      "you are grace made visble ",
+      "a testimone with divine  patience and gentle design",
+      "if you could see yourself through my eyes"
+     ] },
+    { title: "IF- Rudyard Kipling", music: "audio/9.mp3", lines: [
+      "If you can keep your head when all about you",   
+      "Are losing theirs and blaming it on you,",   
+      "If you can trust yourself when all men doubt you,",
+      "But make allowance for their doubting too;",   
+      "If you can wait and not be tired by waiting,",
+      "Or being lied about, don’t deal in lies,",
+      "Or being hated, don’t give way to hating,",
+      "And yet don’t look too good, nor talk too wise:",
+
+      "If you can dream—and not make dreams your master;",     
+      "If you can think—and not make thoughts your aim;",   
+      "If you can meet with Triumph and Disaster",
+      "And treat those two impostors just the same;",   
+      "If you can bear to hear the truth you’ve spoken",
+      "Twisted by knaves to make a trap for fools,",
+      "Or watch the things you gave your life to, broken,",
+      "And stoop and build ’em up with worn-out tools:",
+
+      "If you can make one heap of all your winnings",
+      "And risk it on one turn of pitch-and-toss,",
+      "And lose, and start again at your beginnings",
+      "And never breathe a word about your loss;",
+      "If you can force your heart and nerve and sinew",
+      "To serve your turn long after they are gone,",   
+      "And so hold on when there is nothing in you",
+      "Except the Will which says to them: ‘Hold on!",
+
+      " If you can talk with crowds and keep your virtue,",     
+      "Or walk with Kings—nor lose the common touch,",
+      " If neither foes nor loving friends can hurt you,",
+      "If all men count with you, but none too much;",
+      "If you can fill the unforgiving minute",
+      "With sixty seconds’ worth of distance run,   ",
+      "Yours is the Earth and everything that’s in it,   ",
+      "And—which is more—you’ll be a Man, my son!" ] },
+
+    { title: "My poems", music: "audio/poem-10.mp3", lines: [
+      "Imagine being soo humbled that you can think of many beautiful things",
+    "But can only think of it in the mind and see it sillhoute passing", ] },
+
+    ],
   roomNames: ["Welcome","Message","Memories","Poems","Stars","Fireworks"]
 };
 /* ================================================================== */
